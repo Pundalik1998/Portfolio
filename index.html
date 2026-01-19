@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pundalik — Webflow Developer</title>
+  <meta name="description" content="Pundalik — Webflow Developer. Webflow, React, JavaScript, API integrations. 3+ years experience." />
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" role="banner">
+    <div class="container nav-row">
+      <a class="brand" href="#hero">Pundalik</a>
+
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav id="main-nav" class="nav" role="navigation" aria-label="Main navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link btn-link">Contact</a>
+        <button id="dark-toggle" class="icon-btn" aria-label="Toggle dark mode">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section id="hero" class="hero section">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <!-- left: text -->
+        <div class="hero-content fade">
+          <p class="eyebrow">Webflow Developer</p>
+          <h1>Hi — I’m <span class="typed" aria-live="polite"></span></h1>
+          <p class="lead">Webflow-focused developer with experience building responsive, CMS-driven, and SEO-optimized websites.
+Strong in Webflow structure, interactions, and clean layouts, with working knowledge of React and JavaScript for dynamic features.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn ghost" href="./images/pundalik-masurkar-resume-webflow.pdf">Download Resume</a>
+          </div>
+        </div>
+
+        <!-- right: mockup -->
+        <div class="hero-visual float fade delay">
+          <img src="./images/Portfolio-mockup.png" alt="Portfolio mockup" loading="lazy">
+        </div>
+      </div>
+
+      <a class="scroll-down" href="#about" aria-label="Scroll to About">⌄</a>
+    </section>
+
+    <!-- ABOUT (image left, content right) -->
+    <section id="about" class="about section fade">
+      <div class="container about-grid">
+        <div class="about-media float delay">
+          <img src="./images/Developer-Illustration.png" alt="Developer illustration" loading="lazy">
+        </div>
+
+        <div class="about-content">
+          <h2>About Me</h2>
+          <p>I am a Webflow Developer with hands-on experience creating modern, responsive, and scalable websites using Webflow CMS, interactions, and best practices.
+I focus on clean class structure, reusable components, and performance optimization.
+I also have experience using JavaScript and React for dynamic functionality and API integration, which helps in building more interactive web experiences.</p>
+
+          <div class="about-icons" aria-hidden="false">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/webflow.svg" alt="Webflow" title="Webflow">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/react.svg" alt="React" title="React">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/javascript.svg" alt="JavaScript" title="JavaScript">
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills section gray">
+      <div class="container">
+        <div class="section-head fade">
+          <h2>Skills</h2>
+          <p class="lead">Webflow-first developer — also skilled in React and JavaScript for dynamic and integrated features.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card card fade">
+            <div class="skill-hdr">
+              <img class="skill-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/webflow.svg" alt="Webflow icon" loading="lazy">
+              <h3>Webflow</h3>
+            </div>
+            <p class="skill-desc">CMS architecture, Client-First class structure, interactions and forms.</p>
+            
+          </article>
+
+          <article class="skill-card card fade delay">
+            <div class="skill-hdr">
+              <img class="skill-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/react.svg" alt="React icon" loading="lazy">
+              <h3>Frontend (React / JS)</h3>
+            </div>
+            <p class="skill-desc">Reusable components, hooks, and DOM integrations for advanced UI.</p>
+            
+          </article>
+
+          <article class="skill-card card fade delay-more">
+            <div class="skill-hdr">
+              <img class="skill-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/javascript.svg" alt="JavaScript icon" loading="lazy">
+              <h3>APIs & Integrations</h3>
+            </div>
+            <p class="skill-desc">REST APIs, fetch/axios, forms integrations and webhooks.</p>
+            
+          </article>
+        </div>
+      </div>
+    </section>
+
+   <!-- PROJECTS -->
+<section id="projects" class="projects section">
+  <div class="container">
+    <div class="section-head fade">
+      <h2>Projects</h2>
+      <p class="lead">Webflow projects showcasing strategy, execution, and measurable impact.</p>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- Deemerge -->
+      <article class="project card fade">
+        <div class="project-image">
+          <img src="./images/deemerge.png" alt="Deemerge AI platform website" loading="lazy">
+        </div>
+        <div class="project-body">
+          <h3>Deemerge – AI Workflow Assistant</h3>
+          <p class="project-desc">
+            A modern Webflow website for an AI-powered productivity platform that helps teams prioritize conversations, extract insights, and act faster through intelligent message analysis.
+          </p>
+          <a href="https://www.deemerge.ai/" target="_blank" rel="noopener" class="project-link">
+            View Live Site →
+          </a>
+        </div>
+      </article>
+
+      <!-- Juice -->
+      <article class="project card fade">
+        <div class="project-image">
+          <img src="./images/juice-staging.png" alt="Juice creative agency website" loading="lazy">
+        </div>
+        <div class="project-body">
+          <h3>Juice – Creative Agency Website</h3>
+          <p class="project-desc">
+            A visually engaging Webflow website built for a creative agency, focused on strong brand storytelling, clear service presentation, and a responsive, performance-optimized layout.
+          </p>
+          <a href="https://juice-staging.webflow.io/" target="_blank" rel="noopener" class="project-link">
+            View Live Site →
+          </a>
+        </div>
+      </article>
+
+      <!-- MiracleMint -->
+      <article class="project card fade">
+        <div class="project-image">
+          <img src="./images/miracleMint.png" alt="MiracleMint financial advisory website" loading="lazy">
+        </div>
+        <div class="project-body">
+          <h3>MiracleMint – Financial & R&D Advisory</h3>
+          <p class="project-desc">
+            A clean and trust-driven Webflow website for a financial advisory firm, highlighting R&D tax incentives, client success stories, and professional services for startups and enterprises.
+          </p>
+          <a href="https://www.miraclemint.com.au/" target="_blank" rel="noopener" class="project-link">
+            View Live Site →
+          </a>
+        </div>
+      </article>
+
+      <!-- Enforcity -->
+      <article class="project card fade">
+        <div class="project-image">
+          <img src="./images/enforcity.png" alt="Enforcity AI content protection platform" loading="lazy">
+        </div>
+        <div class="project-body">
+          <h3>Enforcity – AI Content Protection Platform</h3>
+          <p class="project-desc">
+            Designed and developed a professional Webflow site for an AI-driven content protection service, showcasing automated piracy detection, DMCA takedowns, and creator-first solutions.
+          </p>
+          <a href="https://www.enforcity.com/" target="_blank" rel="noopener" class="project-link">
+            View Live Site →
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- EXPERIENCE -->
+<section id="experience" class="experience section gray">
+  <div class="container">
+    <div class="section-head fade">
+      <h2>Experience</h2>
+    </div>
+
+    <ul class="experience-list fade">
+
+      <li>
+        <strong>Senior Web Developer — Walstar Technologies Pvt. Ltd.</strong>
+        <span class="experience-meta">Aug 2023 – Oct 2025</span>
+        <p>
+          Developed and maintained front-end user interfaces for complex web applications using
+          HTML, CSS, JavaScript, jQuery, React, and Webflow. Designed and delivered multiple
+          Webflow-based websites for startups and small businesses, including CMS-driven blogs,
+          landing pages, and portfolio sites. Implemented custom animations and transitions using
+          Webflow Interactions, while improving website performance, SEO scores, and overall user
+          experience through clean structure and responsive design.
+        </p>
+      </li>
+
+      <li>
+        <strong>Web Developer Intern — Wolfox Services Pvt. Ltd., Kolhapur</strong>
+        <span class="experience-meta">Feb 2023 – May 2023</span>
+        <p>
+          Worked on full-stack web application features using Java, Spring Boot, React, and MySQL.
+          Built and integrated REST APIs, connected backend services with frontend components,
+          and assisted in database design, authentication workflows, and application deployment.
+          Gained hands-on experience in scalable application architecture and team-based
+          development.
+        </p>
+      </li>
+
+    </ul>
+  </div>
+</section>
+
+
+    <!-- CONTACT -->
+<section id="contact" class="contact section">
+  <div class="container">
+    <div class="section-head fade">
+      <h2>Contact</h2>
+      <p class="lead">Let’s connect and discuss opportunities.</p>
+    </div>
+
+    <div class="contact-box fade">
+      <p>
+        📧 Email:
+        <a href="mailto:pundalik@email.com">pundalik@email.com</a>
+      </p>
+
+      <p>
+        🔗 LinkedIn:
+        <a href="https://linkedin.com/in/pundalik" target="_blank" rel="noopener">
+          linkedin.com/in/pundalik
+        </a>
+      </p>
+
+      <p>
+        📄 Resume:
+        <a href="./images/pundalik-masurkar-resume-webflow.pdf" download>
+          Download PDF
+        </a>
+      </p>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <small>© 2026 Pundalik • Webflow Developer</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
